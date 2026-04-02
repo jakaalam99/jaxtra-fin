@@ -1,0 +1,178 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.header p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+.goalsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+.goalCard {
+  background: transparent;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: #FFFFFF;
+}
+
+.goalCard h3 {
+  color: #FFFFFF !important;
+}
+
+.goalHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.goalIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+}
+
+.goalTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.editBtn {
+  background: none;
+  border: none;
+  color: #94A3B8;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.editBtn:hover {
+  color: var(--primary);
+  transform: scale(1.1);
+}
+
+.progressLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.goalMeta h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #FFFFFF;
+  flex: 1;
+}
+
+.goalMeta span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.progressBar {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #1E5BFF; /* Primary blue fallback */
+  background: var(--primary, #1E5BFF);
+  border-radius: 5px;
+  transition: width 0.5s ease-out;
+}
+
+.progressPercent {
+  font-size: 12px;
+  color: #64748B;
+  text-align: right;
+  font-weight: 500;
+}
+
+.actionArea {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 16px;
+}
+
+.viewAllocations {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 24px;
+  background: transparent;
+  border-radius: 24px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.emptyIcon {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.empty h3 {
+  font-size: 20px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.empty p {
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .goalsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,169 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success);
+  padding: 8px 16px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.statIcon {
+  width: 52px;
+  height: 52px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+}
+
+.statInfo span {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.statInfo h3 {
+  font-size: 1.5rem;
+  color: #FFFFFF;
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.desc {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  margin-bottom: 24px;
+}
+
+.toggleList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.toggleItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toggleText h4 {
+  font-size: 0.95rem;
+  color: #FFFFFF;
+}
+
+.toggleText p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.toggle {
+  width: 48px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 99px;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.toggle.active {
+  background: var(--success);
+}
+
+.knob {
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: transform 0.2s;
+}
+
+.active .knob {
+  transform: translateX(24px);
+}
+
+.error {
+  padding: 40px;
+  text-align: center;
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.userForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.userForm input, .userForm select {
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+}
+
+.message {
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.message.success {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.message.error {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+@media (max-width: 1024px) {
+
+  .mainGrid {
+    grid-template-columns: 1fr;
+  }
+}

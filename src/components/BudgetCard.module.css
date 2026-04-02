@@ -1,0 +1,74 @@
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid #E2E8F0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.catInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  font-weight: 600;
+  color: var(--primary-navy);
+}
+
+.remaining {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.total {
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.progressContainer {
+  height: 8px;
+  background: #F1F5F9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Status variants */
+.under .progressBar { background: #10B981; } /* success */
+.near .progressBar { background: #F59E0B; } /* warning */
+.over .progressBar { background: #EF4444; } /* danger */
+
+.near .remaining { color: #F59E0B; font-weight: 600; }
+.over .remaining { color: #EF4444; font-weight: 600; }
+
+.card.over {
+  border-color: rgba(239, 68, 68, 0.2);
+  background: rgba(239, 68, 68, 0.02);
+}
+
+.card.near {
+  border-color: rgba(245, 158, 11, 0.2);
+  background: rgba(245, 158, 11, 0.02);
+}
+

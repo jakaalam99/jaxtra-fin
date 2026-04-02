@@ -1,0 +1,144 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.header p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.statCard {
+  background: transparent;
+  color: #FFFFFF;
+  padding: 24px;
+  border: none;
+}
+
+.statCard span {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.statCard h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-top: 8px;
+  background: var(--accent-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.accountsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.accountCard {
+  background: transparent;
+  padding: 24px;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transition: all 0.2s ease;
+}
+
+.accountCard:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.accHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.accIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+}
+
+.accMeta {
+  flex: 1;
+}
+
+.accMeta h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #FFFFFF;
+}
+
+.accMeta span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.accActions {
+  display: flex;
+  gap: 8px;
+}
+
+.accActions button {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.accActions button:hover {
+  color: var(--primary);
+}
+
+.accActions button.delete:hover {
+  color: #EF4444;
+}
+
+.accAmount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 64px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  color: rgba(255, 255, 255, 0.5);
+}
