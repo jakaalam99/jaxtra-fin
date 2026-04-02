@@ -191,8 +191,8 @@ const History = () => {
                         <div className={styles.categoryIcon} style={{ background: (category?.color || '#94A3B8') + '20', color: category?.color || '#94A3B8' }}>
                           <CategoryIcon name={tx.category_name} size={16} />
                         </div>
-                        <div>
-                          <p className={styles.notes}>{tx.notes || 'Tanpa catatan'}</p>
+                        <div className={styles.txDetails}>
+                          <p className={styles.notes} title={tx.notes}>{tx.notes || 'Tanpa catatan'}</p>
                           <span className={styles.type}>{tx.type === 'income' ? 'Pendapatan' : 'Pengeluaran'}</span>
                         </div>
                       </div>
